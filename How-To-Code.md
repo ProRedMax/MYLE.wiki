@@ -5,7 +5,3 @@ Please _**always**_ use
 #pragma once
 ```
 in the C++ header.
-
-## Note
-
-Please make as many separate classes as possible!
